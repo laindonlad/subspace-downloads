@@ -37,7 +37,7 @@ noticeboard page. That matters when there is no internet, which is what the whol
 
 ## Updating
 
-Double-click the logo in the app, then press **Check for updates**. Nothing checks by itself.
+Press **About** on the picture at the top, then press **Check for updates**. Nothing checks by itself.
 
 The exe download is the exception. It will say a newer version is out, but it cannot replace
 itself, so download it from this page again and unzip it over the old folder. Your keys, settings
