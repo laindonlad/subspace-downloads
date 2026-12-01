@@ -1,8 +1,8 @@
 {
-  "version": 6,
-  "name": "0.6-test",
+  "version": 7,
+  "name": "0.7-test",
   "files": {
-    "subspace-android.apk": { "sha256": "73cff4777ebf5c7367178d535f6e71de532e21550efdeec4b2e813a98216c09d", "size": 16183194 },
-    "subspace-windows.zip": { "sha256": "9b309e0852c98666c87f58a72d424d1ab3eae132fa07d455d53603665b59ccd4", "size": 44143293 }
+    "subspace-android.apk": { "sha256": "a765e820bd7ec0e1e030d6833ec3721a4320e2009a6f6521fbfec5673f63e38d", "size": 16183194 },
+    "subspace-windows.zip": { "sha256": "d3d41dcbb1e8a90f717002b44a7d129acba9aec5e5277975a3645313461f5c76", "size": 44155740 }
   }
 }
