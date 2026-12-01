@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "0.2-test",
+  "files": {
+    "subspace-android.apk": { "sha256": "00f95e8a219f8698cd88c98e39616134a4a70769a04a276974e47aaffc0fb106", "size": 16164872 },
+    "subspace-windows.zip": { "sha256": "9ab82090152a3eaa1a6c0eaa8b2ae35e2723909886a330261830e2efe0f2525a", "size": 28778498 }
+  }
+}
